@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @akomaristiy
-- 👀 I’m interested in learning programming and much more
-- 🌱 I’m currently learning PHP, C++, Java
-- 📫 How to reach me: anphylingua@gmail.com
+God has abandoned this repo. Enter at your own risk.
